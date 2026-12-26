@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zeropx-guardrail"
+version = "1.0.0"
+description = "Deterministic Prompt Noise-Gate, Out-of-Model SQLite WAL Budget Circuit Breaker & Dual-Hash WORM Receipt SDK for Autonomous AI Agents (C++26 Native + Cross-Platform Fallback)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ZeroPx Sovereign Systems", email = "commercial@zeropx.ai"}]
+keywords = ["ai-agents", "finops", "circuit-breaker", "mcp", "worm-ledger", "prompt-compression"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C++",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Security :: Cryptography",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/NixEngine/zeropx-guardrail-sdk"
+Repository = "https://github.com/NixEngine/zeropx-guardrail-sdk"
+Issues = "https://github.com/NixEngine/zeropx-guardrail-sdk/issues"
